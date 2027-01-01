@@ -23,7 +23,7 @@
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "^5.0.0",
-    "@vue/test-utils": "^2.4.1",
+    "@vue/test-utils": "^2.6.0",
     "@vitest/ui": "^0.34.6",
     "@vitest/coverage-v8": "^0.34.6",
     "vite": "^8.0.10",
